@@ -1,0 +1,4 @@
+Segment_ID,Segment_Name,customers,churners,features_used,accuracy,precision,recall,f1,roc_auc
+0,Steady Premium,232,24,6,0.97,0.779,1.0,0.875,0.999
+1,Loyal Mid-Spend,144,10,6,0.951,0.667,0.8,0.693,0.963
+2,High-Risk Budget,124,19,5,0.944,0.784,0.95,0.844,0.997
